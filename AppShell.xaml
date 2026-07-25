@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Atlas.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:pages="clr-namespace:Atlas.Pages"
+    FlyoutBehavior="Disabled">
+
+    <TabBar>
+
+        <ShellContent
+            Title="Ana Sayfa"
+            Icon="home.png"
+            ContentTemplate="{DataTemplate pages:DashboardPage}" />
+
+        <ShellContent
+    Title="Müşteriler"
+    ContentTemplate="{DataTemplate pages:CustomersPage}"
+    Route="CustomersPage" />
+
+        <ShellContent
+            Title="Stok"
+            Icon="inventory.png"
+            ContentTemplate="{DataTemplate pages:InventoryPage}" />
+
+        <ShellContent
+            Title="Atlas AI"
+            Icon="ai.png"
+            ContentTemplate="{DataTemplate pages:AtlasAIPage}" />
+
+        <ShellContent
+            Title="Ayarlar"
+            Icon="settings.png"
+            ContentTemplate="{DataTemplate pages:SettingsPage}" />
+
+    </TabBar>
+
+</Shell>

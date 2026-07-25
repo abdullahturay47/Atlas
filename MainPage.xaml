@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Atlas.MainPage"
+             BackgroundColor="#F5F7FA">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,60"
+            Spacing="25">
+
+            <Label
+                Text="ATLAS"
+                FontSize="40"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                TextColor="#1E3A8A"/>
+
+            <Label
+                Text="Yapay Zeka Destekli İşletme Yönetim Sistemi"
+                FontSize="18"
+                HorizontalTextAlignment="Center"
+                TextColor="Gray"/>
+
+            <Frame
+                CornerRadius="20"
+                Padding="20"
+                BackgroundColor="White"
+                HasShadow="True">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <Label
+                        Text="Hoş Geldiniz 👋"
+                        FontSize="24"
+                        FontAttributes="Bold"/>
+
+                    <Label
+                        Text="İşletmenizi tek ekrandan yönetin."
+                        TextColor="Gray"/>
+
+                    <Button
+                        Text="Giriş Yap"
+                        HeightRequest="55"
+                        BackgroundColor="#2563EB"
+                        TextColor="White"
+                        CornerRadius="12"/>
+
+                    <Button
+                        Text="Demo İncele"
+                        HeightRequest="55"
+                        BackgroundColor="#10B981"
+                        TextColor="White"
+                        CornerRadius="12"/>
+
+                </VerticalStackLayout>
+
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

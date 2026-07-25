@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Atlas.Pages.CustomersPage"
+    Title="Müşteriler"
+    BackgroundColor="#F5F7FA">
+
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+
+        <Button
+            Text="➕ Yeni Müşteri"
+            HeightRequest="50"
+            BackgroundColor="#2563EB"
+            TextColor="White"
+            Clicked="AddCustomer_Clicked" />
+
+
+        <Label
+            Text="Müşteri Listesi"
+            FontSize="28"
+            FontAttributes="Bold"
+            TextColor="#1E293B" />
+
+
+        <CollectionView
+            x:Name="CustomersList"
+            SelectionMode="Single"
+            SelectionChanged="CustomersList_SelectionChanged">
+
+
+            <CollectionView.ItemTemplate>
+
+                <DataTemplate>
+
+                    <Frame
+    Margin="0,5"
+    Padding="15"
+    CornerRadius="12"
+    BackgroundColor="White"
+    BindingContext="{Binding .}">
+
+                        <VerticalStackLayout Spacing="5">
+
+
+                            <Label
+                                Text="{Binding FullName}"
+                                FontSize="20"
+                                FontAttributes="Bold"
+                                TextColor="#1E293B" />
+
+
+                            <Label
+                                Text="{Binding Phone}"
+                                FontSize="16"
+                                TextColor="#475569" />
+
+
+                            <Label
+                                Text="{Binding Address}"
+                                FontSize="14"
+                                TextColor="#64748B" />
+
+
+                            <Label
+                                Text="{Binding CreatedAt}"
+                                FontSize="12"
+                                TextColor="#94A3B8" />
+
+
+                        </VerticalStackLayout>
+
+
+                    </Frame>
+
+                </DataTemplate>
+
+            </CollectionView.ItemTemplate>
+
+
+        </CollectionView>
+
+
+    </VerticalStackLayout>
+
+
+</ContentPage>

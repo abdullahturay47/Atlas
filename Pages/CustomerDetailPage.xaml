@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Atlas.Pages.CustomerDetailPage"
+    Title="Müşteri Detay"
+    BackgroundColor="#F5F7FA">
+
+
+    <ScrollView>
+
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+
+            <Label
+                x:Name="NameLabel"
+                FontSize="28"
+                FontAttributes="Bold"
+                TextColor="#1E293B"/>
+
+
+            <Frame
+                BackgroundColor="White"
+                CornerRadius="15"
+                Padding="20">
+
+                <VerticalStackLayout Spacing="10">
+
+                    <Label
+                        x:Name="PhoneLabel"
+                        FontSize="18"/>
+
+                    <Label
+                        x:Name="AddressLabel"
+                        FontSize="18"/>
+
+                    <Label
+                        x:Name="NotesLabel"
+                        FontSize="18"/>
+
+                    <Label
+                        x:Name="DateLabel"
+                        FontSize="14"/>
+
+                </VerticalStackLayout>
+
+            </Frame>
+
+
+            <Button
+                Text="🗑 Sil"
+                BackgroundColor="#DC2626"
+                TextColor="White"
+                Clicked="Delete_Clicked"/>
+
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
